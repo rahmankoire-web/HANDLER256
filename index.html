@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MarketBridge — a global marketplace connecting buyers and sellers.">
+<title>MarketBridge | Buy and sell worldwide</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">M</span><span>market<span class="brand-accent">bridge</span></span></a>
+  <div class="location"><span>Deliver to</span><strong>🌍 Worldwide</strong></div>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search products, commodities and sellers..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+  <nav class="header-actions"><button class="text-btn" id="sellNav">Sell on MarketBridge</button><button class="icon-btn" id="accountBtn">♙ <span>Account</span></button><button class="icon-btn cart-btn" id="cartBtn">🛒 <span>Cart</span><b id="cartCount">0</b></button></nav>
+</header>
+<div class="trust-strip"><span>✓ Global marketplace</span><span>✓ Compare sellers</span><span>✓ Buyer-first shopping</span><span>✓ Seller opportunities</span></div>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">ONE MARKET. MANY POSSIBILITIES.</p><h1>Trade beyond<br><em>borders.</em></h1><p>Discover products and commodities from independent sellers. Connect with suppliers and buyers around the world.</p><div class="hero-actions"><a class="primary" href="#market">Explore marketplace</a><button class="secondary" id="heroSell">Start selling</button></div><div class="hero-stats"><div><strong>Worldwide</strong><span>buyer reach</span></div><div><strong>Many categories</strong><span>one marketplace</span></div><div><strong>Direct connection</strong><span>buyer to seller</span></div></div></div>
+ <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="globe">🌐</div><div class="float-card fc-one">📦 <span><b>Products</b><small>Ready to discover</small></span></div><div class="float-card fc-two">🤝 <span><b>Global trade</b><small>Made more accessible</small></span></div><div class="float-card fc-three">🚚 <span><b>Worldwide reach</b><small>Connect across markets</small></span></div></div>
+</section>
+<section class="category-section"><div class="section-head"><div><p class="eyebrow">SHOP BY INTEREST</p><h2>Explore categories</h2></div><span class="muted">Find what your business needs</span></div><div class="categories" id="categories">
+<button class="category active" data-category="All"><span>🛍️</span>All products</button><button class="category" data-category="Agriculture"><span>🌾</span>Agriculture</button><button class="category" data-category="Food"><span>🥜</span>Food & produce</button><button class="category" data-category="Electronics"><span>📱</span>Electronics</button><button class="category" data-category="Fashion"><span>👕</span>Fashion</button><button class="category" data-category="Home"><span>🏠</span>Home & living</button><button class="category" data-category="Materials"><span>🧱</span>Raw materials</button></div></section>
+<section id="market" class="market-section"><div class="section-head"><div><p class="eyebrow">THE MARKETPLACE</p><h2>Popular products</h2><p class="muted">Explore sample listings from sellers. Prices and sellers below are demonstration data.</p></div><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div><div class="product-grid" id="productGrid"></div><div class="empty hidden" id="emptyState">No products match your search. Try another keyword or category.</div></section>
+<section class="seller-banner"><div><p class="eyebrow">GROW YOUR BUSINESS</p><h2>Take your products to the world.</h2><p>Create a listing, introduce your business and reach customers beyond your local market.</p></div><button class="primary" id="sellerBannerBtn">Become a seller <span>→</span></button></section>
+<section class="how"><div class="section-head"><div><p class="eyebrow">SIMPLE BY DESIGN</p><h2>How MarketBridge works</h2></div></div><div class="steps"><article><span>01</span><h3>Discover</h3><p>Browse products and compare offers from sellers.</p></article><article><span>02</span><h3>Connect</h3><p>Review seller details and enquire about availability, quality and delivery.</p></article><article><span>03</span><h3>Trade with care</h3><p>Agree on terms and use secure, traceable payment and delivery arrangements.</p></article></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">M</span><span>market<span class="brand-accent">bridge</span></span></a><p>Connecting buyers and sellers worldwide.</p><div class="footer-links"><a href="#market">Marketplace</a><a href="#categories">Categories</a><a href="#" id="footerSell">Sell with us</a></div><small>© 2026 MarketBridge. Demo marketplace concept.</small></footer>
+<div class="overlay hidden" id="overlay"></div>
+<aside class="drawer hidden" id="cartDrawer"><div class="drawer-head"><h2>Your cart</h2><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total"><span>Estimated subtotal</span><strong id="cartTotal">$0.00</strong></div><button class="primary full" id="checkoutBtn">Continue to checkout</button><small>Demo only: checkout and payment processing are not connected.</small></div></aside>
+<div class="modal hidden" id="sellerModal"><div class="modal-head"><div><p class="eyebrow">JOIN THE MARKETPLACE</p><h2>Create a product listing</h2></div><button class="close" data-close>×</button></div><form id="sellerForm" class="seller-form"><label>Product name<input required name="name" placeholder="e.g. Premium Arabica coffee beans"></label><div class="form-row"><label>Category<select name="category"><option>Agriculture</option><option>Food</option><option>Electronics</option><option>Fashion</option><option>Home</option><option>Materials</option></select></label><label>Price (USD)<input required name="price" type="number" min="0.01" step="0.01" placeholder="25.00"></label></div><label>Seller / business name<input required name="seller" placeholder="Your business name"></label><label>Country<input required name="country" placeholder="Your country"></label><label>Short description<textarea name="description" rows="3" placeholder="Describe quality, quantity and availability"></textarea></label><button class="primary full">Publish demo listing</button><p class="form-note">This prototype saves listings in this browser only. It does not create a verified seller account.</p></form></div>
+<div class="modal hidden" id="accountModal"><div class="modal-head"><div><p class="eyebrow">YOUR MARKETPLACE</p><h2>Welcome to MarketBridge</h2></div><button class="close" data-close>×</button></div><p>Account registration and sign-in will be available when the secure backend is connected.</p><button class="primary full" id="accountSell">Create a seller listing instead</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html><script>
+// === EASY LOGIN - No Backend Needed ===
+function getUsers(){ return JSON.parse(localStorage.getItem('mb_users')||'{}'); }
+function saveUsers(u){ localStorage.setItem('mb_users', JSON.stringify(u)); }
+
+// When page loads, fix the popup
+window.addEventListener('load', function(){
+  let modal = document.querySelector('.modal, #authModal, [id*=modal], [class*=modal]');
+  if(!modal) return;
+  // Replace popup content with working login
+  modal.innerHTML = `
+  <div style="background:#fff;padding:20px;border-radius:15px;width:90%;max-width:350px;color:#000">
+    <div style="display:flex;justify-content:space-between"><h2 id="authTitle">Create Account</h2><span onclick="closePopup()" style="cursor:pointer;font-size:22px">✕</span></div>
+    <input id="authName" placeholder="Your Name" style="width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px">
+    <input id="authPhone" placeholder="Phone e.g. 0700000000" style="width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px">
+    <input id="authPass" type="password" placeholder="Create Password" style="width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:10px">
+    <button onclick="createAccount()" style="width:100%;padding:12px;background:#0a7a42;color:#fff;border:none;border-radius:10px;font-size:16px">Create Account</button>
+    <button onclick="doLogin()" style="width:100%;padding:12px;background:#111;color:#fff;border:none;border-radius:10px;margin-top:8px">Login Instead</button>
+    <p id="authMsg" style="text-align:center;margin-top:10px;color:green"></p>
+    <p style="text-align:center;font-size:12px;color:#777">Saved on this phone. No backend needed.</p>
+  </div>`;
+  modal.style.display = 'flex';
+});
+
+function closePopup(){
+  let modal = document.querySelector('.modal, #authModal, [id*=modal], [class*=modal]');
+  if(modal) modal.style.display='none';
+}
+function createAccount(){
+  let name=document.getElementById('authName').value;
+  let phone=document.getElementById('authPhone').value;
+  let pass=document.getElementById('authPass').value;
+  if(!name||!phone||!pass){alert('Fill all fields');return;}
+  let users=getUsers();
+  users[phone]={name:name,pass:pass};
+  saveUsers(users);
+  localStorage.setItem('mb_current',phone);
+  document.getElementById('authMsg').innerText='✅ Account Created! Welcome '+name;
+  setTimeout(closePopup,1500);
+}
+function doLogin(){
+  let phone=document.getElementById('authPhone').value;
+  let pass=document.getElementById('authPass').value;
+  let users=getUsers();
+  if(users[phone] && users[phone].pass===pass){
+    localStorage.setItem('mb_current',phone);
+    document.getElementById('authMsg').innerText='✅ Welcome back '+users[phone].name;
+    setTimeout(closePopup,1500);
+  } else { alert('Wrong phone or password. Create account first.'); }
+}
+// Make any Login button open the popup again
+document.addEventListener('click',function(e){
+  if(e.target.innerText && e.target.innerText.toLowerCase().includes('login')){
+    let modal=document.querySelector('.modal, #authModal, [id*=modal], [class*=modal]');
+    if(modal) modal.style.display='flex';
+  }
+});
+</script>
